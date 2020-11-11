@@ -1,1 +1,1 @@
-This is a wiki-based repo for papers and other materials that have been appeared in group discussions at the UVA NLP group.
+This is a wiki-based repo for papers and other materials that appeared in group discussions at the UVA NLP group.
